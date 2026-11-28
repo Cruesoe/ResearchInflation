@@ -1,4 +1,4 @@
-# Checks run by Deploy-Mod before deploying: translation keys match the source, no tiny fonts, preview size.
+# Checks that translation keys match the source, no tiny fonts are used, and the preview size.
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $failures = New-Object System.Collections.Generic.List[string]
