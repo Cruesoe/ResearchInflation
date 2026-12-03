@@ -5,7 +5,6 @@ using Verse;
 
 namespace ResearchInflation
 {
-    // Draws the mod settings: inflation controls, era costs and the projected cost of the tree
     public class SettingsPage
     {
         private const float RowHeight = 30f;
