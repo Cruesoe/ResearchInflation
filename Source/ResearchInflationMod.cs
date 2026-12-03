@@ -13,7 +13,7 @@ namespace ResearchInflation
         public ResearchInflationMod(ModContentPack content) : base(content)
         {
             Settings = this.GetSettings<ResearchInflationSettings>();
-            new Harmony("com.researchinflation.core").PatchAll();
+            new Harmony("com.researchinflation.core").PatchAll(typeof(ResearchInflationMod).Assembly);
         }
 
         public override string SettingsCategory()
