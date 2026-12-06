@@ -23,3 +23,6 @@ Settings changes apply straight away, including to a game in progress.
 [h2]Compatibility[/h2]
 Works with modded research trees, including Vanilla Factions Expanded - Tribals and the Progression mods. Anomaly knowledge projects are left alone.
 Safe to add to an existing save. In-progress research keeps its percentage when the mod is added.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
